@@ -1,0 +1,121 @@
+{
+  "projectType": "saas",
+  "projectName": "IdentityPilot Control Center",
+  "projectDescription": "Comprehensive identity and access management platform integrating Zitadel, Firezone, and Pomerium for zero-trust network access",
+  "theme": "aspen",
+  "primaryColor": "#8727fc",
+  "lightColor": "#8c51fc",
+  "darkColor": "#0c040c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/environment",
+              "deployment/production"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/zitadel",
+              "integrations/firezone",
+              "integrations/pomerium",
+              "integrations/supabase"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/client-provisioning",
+              "features/jit-access",
+              "features/access-management",
+              "features/support-tickets",
+              "features/timeline-events"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "admin/users",
+              "admin/groups",
+              "admin/organizations",
+              "admin/access-graph"
+            ]
+          },
+          {
+            "group": "Migration",
+            "pages": [
+              "migration/tailscale-to-firezone"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Edge Functions",
+            "pages": [
+              "api/zitadel-api",
+              "api/firezone-api",
+              "api/client-provisioning",
+              "api/access-management",
+              "api/webauthn"
+            ]
+          },
+          {
+            "group": "Database Schema",
+            "pages": [
+              "api/database/clients",
+              "api/database/users",
+              "api/database/access-requests"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Zitadel OIDC authentication with PKCE flow",
+    "Firezone zero-trust network access with WireGuard VPN",
+    "Pomerium identity-aware proxy for web applications",
+    "Automated client provisioning workflow",
+    "Just-in-time (JIT) access provisioning with automatic expiration",
+    "Comprehensive audit trail and timeline events",
+    "User, group, and organization management",
+    "Support ticket system",
+    "Docker-based deployment with Supabase backend",
+    "WebAuthn passwordless authentication"
+  ],
+  "publicApiSurface": [
+    "supabase.functions.invoke('zitadel-api')",
+    "supabase.functions.invoke('firezone-api')",
+    "supabase.functions.invoke('client-provisioning')",
+    "supabase.functions.invoke('access-request')",
+    "supabase.functions.invoke('access-approval')",
+    "supabase.functions.invoke('access-revocation')",
+    "supabase.functions.invoke('access-scheduler')",
+    "supabase.functions.invoke('webauthn')",
+    "useAuth()",
+    "useClients()",
+    "useZitadel()",
+    "useTailscale()",
+    "useAccessRequests()",
+    "useClientProvisioning()",
+    "useOrganizations()",
+    "useOrgUsers()"
+  ]
+}
